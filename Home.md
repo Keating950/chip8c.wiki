@@ -1,1 +1,1 @@
-Welcome to the chip8c wiki!
+See the sidebar on the right for further information.
