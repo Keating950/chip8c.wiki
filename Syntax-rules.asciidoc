@@ -1,5 +1,3 @@
-= Syntax rules
-
 == Case sensitivity
 All tokens _except_ <<Literals, numeric literal prefixes>> are parsed case-insensitively.
 ----
