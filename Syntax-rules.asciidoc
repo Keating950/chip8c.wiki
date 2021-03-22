@@ -27,10 +27,11 @@ se v0 V1
 ----
 
 == Literals
-Literals can be written in either binary, octal, decimal, or hexadecimal.
-Literals' numeric bases are determined by the same prefixes used in
-https://gcc.gnu.org/onlinedocs/gcc/Binary-constants.html[GNU C].  For example,
-the number ten is written as following:
+Literals can be written in either binary, octal, decimal, or hexadecimal.  Literals' numeric bases
+are determined by the same prefixes used in
+https://gcc.gnu.org/onlinedocs/gcc/Binary-constants.html[GNU C]. For example, the number ten is
+written as following:
+
 
 ----
 0b1010 # (binary)
@@ -39,7 +40,7 @@ the number ten is written as following:
 0xA    # (hexadecimal)
 ----
 
-Hexadecimal digits can be written in upper or lower case.
+These prefixes are case sensitive, but hexadecimal digits can be written in upper or lower case.
 
 == Comments
 
