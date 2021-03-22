@@ -3,7 +3,7 @@ All tokens _except_ <<Literals, numeric literal prefixes>> are parsed case-insen
 ----
 # Both lines parse identically
 SE V0 0x10
-se v0, 0x10
+se v0 0x10
 ----
 
 == Instructions
