@@ -1,7 +1,7 @@
 == Case sensitivity
 All tokens _except_ <<Literals, numeric literal prefixes>> are parsed case-insensitively.
 ----
-# Both lines parse identically
+; Both lines parse identically
 SE V0 0x10
 se v0 0x10
 ----
@@ -14,7 +14,7 @@ with the exception of newline characters; Only one instruction should appear
 per line. Commas between arguments are optional:
 
 ----
-# Both lines parse identically
+; Both lines parse identically
 se v0 0x10
 se v0, 0x10
 ----
@@ -34,20 +34,20 @@ written as following:
 
 
 ----
-0b1010 # (binary)
-012    # (octal)
-10     # (decimal, no prefix)
-0xA    # (hexadecimal)
+0b1010 ; (binary)
+012    ; (octal)
+10     ; (decimal, no prefix)
+0xA    ; (hexadecimal)
 ----
 
 These prefixes are case sensitive, but hexadecimal digits can be written in upper or lower case.
 
 == Comments
 
-chip8c recognizes `#` as a comment character. Comments can be on their own line
+chip8c recognizes `;` as a comment character. Comments can be on their own line
 or follow an instruction.
 
 ----
-# this is a comment
-se v0 01 # so is this
+; this is a comment
+se v0 01 ; so is this
 ----
